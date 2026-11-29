@@ -161,31 +161,74 @@ kolla_unbuildable_images:
       - haproxy-ssh
       - httpd
       - ironic-prometheus-exporter
+      - ironic-pxe-filter
       - letsencrypt-lego
       - letsencrypt-webserver
+      - multipathd
+      - neutron-ovn-agent
+      - ovn-sb-db-relay
+      - prometheus-openstack-network-exporter
+      - prometheus-valkey-exporter
+      - proxysql
+      - rabbitmq-3-12
+      - rabbitmq-3-13
+      - rabbitmq-4-1
       - skyline-apiserver
       - skyline-console
+      - valkey-server
+      - valkey-base
+      - valkey-sentinel
     centos:
       - haproxy-ssh
       - httpd
       - ironic-prometheus-exporter
+      - ironic-pxe-filter
       - letsencrypt-lego
       - letsencrypt-webserver
+      - multipathd
+      - neutron-ovn-agent
+      - nova-spicehtml5proxy
+      - ovn-sb-db-relay
+      - prometheus-openstack-network-exporter
+      - prometheus-valkey-exporter
+      - proxysql
+      - rabbitmq-3-12
+      - rabbitmq-3-13
+      - rabbitmq-4-1
       - skyline-apiserver
       - skyline-console
+      - tgtd
+      - valkey-server
+      - valkey-base
+      - valkey-sentinel
     rocky:
       - elasticsearch
       - elasticsearch-curator
       - haproxy-ssh
       - httpd
       - ironic-prometheus-exporter
+      - ironic-pxe-filter
       - iscsid
       - kibana
       - letsencrypt-lego
       - letsencrypt-webserver
+      - multipathd
+      - neutron-ovn-agent
+      - nova-spicehtml5proxy
+      - ovn-sb-db-relay
+      - prometheus-openstack-network-exporter
       - prometheus-server
+      - prometheus-valkey-exporter
+      - proxysql
+      - rabbitmq-3-12
+      - rabbitmq-3-13
+      - rabbitmq-4-1
       - skyline-apiserver
       - skyline-console
+      - tgtd
+      - valkey-server
+      - valkey-base
+      - valkey-sentinel
   new_scheme:
     - elasticsearch
     - elasticsearch-curator
