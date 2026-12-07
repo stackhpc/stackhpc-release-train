@@ -1442,6 +1442,7 @@ deprecated_rpm_package_repos:
     short_name: epel_10
     sync_group: epel
     distribution_name: extra-packages-for-enterprise-linux-10-x86_64-
+    sync: false
   # EPEL 10 repository (aarch64)
   - name: Extra Packages for Enterprise Linux 10 (aarch64)
     url: https://dl.fedoraproject.org/pub/epel/10.2/Everything/aarch64/
@@ -1450,6 +1451,7 @@ deprecated_rpm_package_repos:
     short_name: epel_10_aarch64
     sync_group: rocky_10_aarch64
     distribution_name: extra-packages-for-enterprise-linux-10-aarch64-
+    sync: false
   # EPEL 10 repository (source)
   - name: Extra Packages for Enterprise Linux 10 (source)
     url: https://dl.fedoraproject.org/pub/epel/10.2/Everything/source/tree/
@@ -1458,6 +1460,34 @@ deprecated_rpm_package_repos:
     short_name: epel_10_source
     sync_group: epel
     distribution_name: extra-packages-for-enterprise-linux-10-source-
+    sync: false
+  # EPEL 10.2 repository
+  - name: Extra Packages for Enterprise Linux 10.2
+    url: https://dl.fedoraproject.org/pub/epel/10.2/Everything/x86_64/
+    sync_policy: mirror_content_only
+    base_path: epel/10.2/Everything/x86_64/
+    short_name: epel_10_2
+    sync_group: epel
+    distribution_name: extra-packages-for-enterprise-linux-10.2-x86_64-
+    sync: false
+  # EPEL 10.2 repository (aarch64)
+  - name: Extra Packages for Enterprise Linux 10.2 (aarch64)
+    url: https://dl.fedoraproject.org/pub/epel/10.2/Everything/aarch64/
+    sync_policy: mirror_content_only
+    base_path: epel/10.2/Everything/aarch64/
+    short_name: epel_10_2_aarch64
+    sync_group: rocky_10_aarch64
+    distribution_name: extra-packages-for-enterprise-linux-10.2-aarch64-
+    sync: false
+  # EPEL 10.2 repository (source)
+  - name: Extra Packages for Enterprise Linux 10.2 (source)
+    url: https://dl.fedoraproject.org/pub/epel/10.2/Everything/source/tree/
+    sync_policy: mirror_content_only
+    base_path: epel/10.2/Everything/source/tree/
+    short_name: epel_10_2_source
+    sync_group: epel
+    distribution_name: extra-packages-for-enterprise-linux-10.2-source-
+    sync: false
 
   # Docker CE for CentOS 8
   # Deprecated in favour of the Rocky Linux Docker CE repositories
