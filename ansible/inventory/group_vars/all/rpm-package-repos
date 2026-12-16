@@ -782,13 +782,16 @@ rpm_package_repos:
     short_name: turbovnc_source
     sync_group: third_party
     distribution_name: turbovnc-source-
+  # note(owenjones): repo has been disabled by EESSI, same config is shipped by CVMFS,
+  # they're looking at shipping via a COPR repository - if they do, update here and
+  # re-enable, otherwise deprecate.
   # EESSI CernVM-FS config (NB: repo can be used for RHEL8/9 despite path)
-  - name: EESSI CVMFS config - noarch
-    url: http://repo.eessi-infra.org/eessi/rhel/8/noarch/
-    base_path: eessi/rhel/8/noarch/
-    short_name: cernvmfs_eessi_cfg
-    sync_group: third_party
-    distribution_name: cernvmfs-eessi-cfg-
+  # - name: EESSI CVMFS config - noarch
+  #   url: http://repo.eessi-infra.org/eessi/rhel/8/noarch/
+  #   base_path: eessi/rhel/8/noarch/
+  #   short_name: cernvmfs_eessi_cfg
+  #   sync_group: third_party
+  #   distribution_name: cernvmfs-eessi-cfg-
 
   # Base Rocky Linux 10.3 repositories
   - name: Rocky Linux 10.3 - AppStream
